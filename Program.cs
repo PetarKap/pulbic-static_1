@@ -43,6 +43,7 @@
             Glavno.Unos(lstBanka);
             Glavno.Ispis(lstBanka);
             Glavno.Najvise(lstBanka);   
+            //mate
             Console.ReadKey();
 
         }
